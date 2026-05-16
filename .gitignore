@@ -1,0 +1,3 @@
+# tmux-workspace
+*.bak.*
+.DS_Store
